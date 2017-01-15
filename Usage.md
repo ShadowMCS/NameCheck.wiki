@@ -8,6 +8,6 @@ Usage:
 
     CheckSteam(name As String)
 
-Returns true if name is available
-Returns false if name is unavailable
+Returns true if name is available.  
+Returns false if name is unavailable.  
 
